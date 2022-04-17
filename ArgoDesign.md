@@ -26,7 +26,8 @@ ArgoDesign是一个让工程师从繁琐工作中解脱出来快速、高质量�
 ### 二、构建Dom
 
 #### 创建component
-component是构建页面的基本单位，创建dom前需要先生成一个component
+component是构建页面的基本单位，创建dom前需要先生成一个component。
+
 点击+号创建component（鼠标双击或Enter键可修改组件名称）
 
 ![comp](https://user-images.githubusercontent.com/40198159/163708829-df4d2313-d64a-431e-a648-967628dc4618.gif)
@@ -46,4 +47,4 @@ component是构建页面的基本单位，创建dom前需要先生成一个compo
 
 ![cols](https://user-images.githubusercontent.com/40198159/163711193-0b63dd15-aff5-4917-9767-37dcda32bb87.gif)
 
-
+注意：AD可以自动判断有嵌套关系的列和有嵌套关系的行，
