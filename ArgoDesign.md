@@ -17,11 +17,7 @@ ArgoDesign是一个让工程师从繁琐工作中解脱出来快速、高质量�
 #### 加载设计稿
 1)拖拽设计稿到工作区 -> 2)选择几倍图 -> 3)从相关的页面找到目标画板 -> 4)隐藏不需要的选择窗口
 
-<video id="video" controls="" preload="none" poster="封面">
-      <source id="mp4" src="https://user-images.githubusercontent.com/40198159/163707702-d87cba5d-b7c1-4ba1-a99e-c66e30f70c8a.mov" type="video/mp4">
-</videos>
-
-https://user-images.githubusercontent.com/40198159/163707702-d87cba5d-b7c1-4ba1-a99e-c66e30f70c8a.mov
+![res](https://user-images.githubusercontent.com/40198159/163707751-e139508e-eb40-4acf-bdfd-082571a5218e.gif)
 
 
 #### 清理设计稿
