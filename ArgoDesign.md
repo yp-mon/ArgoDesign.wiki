@@ -34,6 +34,7 @@ component是构建页面的基本单位，创建dom前需要先生成一个compo
 #### 创建列
 
 ##### 创建一个空列，并向其中添加元素
+![empty](https://user-images.githubusercontent.com/40198159/163710317-28487a2a-3ab6-42dc-a195-8453d0990b3b.gif)
 
 ##### 选定图层创建成列，并向其中添加元素
 
