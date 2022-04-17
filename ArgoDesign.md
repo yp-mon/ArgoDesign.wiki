@@ -24,3 +24,6 @@ ArgoDesign是一个让工程师从繁琐工作中解脱出来快速、高质量�
 设计稿加载后，AD会缓存相关资源。点击 文件->open recent-> clear menu 可以清理缓存
 
 ### 二、构建Dom
+
+#### 创建component
+component是构建页面的基本单位，创建dom前需要先生成一个component
