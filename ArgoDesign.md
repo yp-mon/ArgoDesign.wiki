@@ -47,4 +47,4 @@ component是构建页面的基本单位，创建dom前需要先生成一个compo
 
 ![cols](https://user-images.githubusercontent.com/40198159/163711193-0b63dd15-aff5-4917-9767-37dcda32bb87.gif)
 
-注意：AD可以自动判断有嵌套关系的列和有嵌套关系的行，
+注意：AD可以根据一组选中图层的包含关系创建出正确嵌套的行或列，但这组选中的图层不能同时包含行和列否则会创建错误的DOM结构。
