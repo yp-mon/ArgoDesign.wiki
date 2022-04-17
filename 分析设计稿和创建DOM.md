@@ -3,8 +3,7 @@
 #### 加载设计稿
 1)拖拽设计稿到工作区 -> 2)选择几倍图 -> 3)从相关的页面找到目标画板 -> 4)隐藏不需要的选择窗口
 
-![res](https://user-images.githubusercontent.com/40198159/163707751-e139508e-eb40-4acf-bdfd-082571a5218e.gif)
-
+![res](https://user-images.githubusercontent.com/40198159/163715100-e3b43b9d-5a14-4300-ae09-40d7efc82518.gif)
 
 #### 清理设计稿
 设计稿加载后，AD会缓存相关资源。点击 文件->open recent-> clear menu 可以清理缓存
