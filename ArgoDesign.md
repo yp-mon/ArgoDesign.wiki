@@ -17,6 +17,8 @@ ArgoDesign是一个让工程师从繁琐工作中解脱出来快速、高质量�
 #### 加载设计稿
 1)拖拽设计稿到工作区 -> 2)选择几倍图 -> 3)从相关的页面找到目标画板 -> 4)隐藏不需要的选择窗口
 
+https://user-images.githubusercontent.com/40198159/163707597-b4ed2c21-a0a8-40a5-bf72-e32d2dd89068.mov
+
 #### 清理设计稿
 设计稿加载后，AD会缓存相关资源。点击 文件->open recent-> clear menu 可以清理缓存
 
