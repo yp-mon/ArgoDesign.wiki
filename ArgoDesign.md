@@ -39,5 +39,7 @@ component是构建页面的基本单位，创建dom前需要先生成一个compo
 (不选择任何图层时点击 C button会创建一个空的div col)
 
 ##### 选定图层创建成列，并向其中添加元素
+![colv](https://user-images.githubusercontent.com/40198159/163710736-0a47b96f-05ec-4820-8d8b-3435ce287de9.gif)
+
 
 ##### 框选一组图层建成列（AD自动判断图层的嵌套关系）
