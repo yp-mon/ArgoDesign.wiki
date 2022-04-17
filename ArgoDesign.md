@@ -31,3 +31,6 @@ component是构建页面的基本单位，创建dom前需要先生成一个compo
 
 ![comp](https://user-images.githubusercontent.com/40198159/163708829-df4d2313-d64a-431e-a648-967628dc4618.gif)
 
+#### 创建列
+
+##### 创建一个空列并向其中添加元素
