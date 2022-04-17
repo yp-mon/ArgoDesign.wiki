@@ -44,5 +44,6 @@ component是构建页面的基本单位，创建dom前需要先生成一个compo
 
 ##### 框选一组图层建成列（AD自动判断图层的嵌套关系）
 
-![cols](https://user-images.githubusercontent.com/40198159/163710969-ddb53d70-3cb7-4628-8942-d89d953ab84d.gif)
+![cols](https://user-images.githubusercontent.com/40198159/163711193-0b63dd15-aff5-4917-9767-37dcda32bb87.gif)
+
 
