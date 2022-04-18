@@ -18,4 +18,4 @@ ArgoDesign是一个让工程师从繁琐工作中解脱出来快速、高质量�
 * [第二步，调整布局](https://github.com/yp-mon/ArgoDesign/wiki/%E8%B0%83%E6%95%B4%E5%B8%83%E5%B1%80)
 
 
-* [第三步，增加动态功能](https://github.com/yp-mon/ArgoDesign/wiki/%E5%8A%A8%E6%80%81%E5%8F%98%E5%8C%96)
+* [第三步，增加动态功能](https://github.com/yp-mon/ArgoDesign/wiki/%E5%A2%9E%E5%8A%A0%E5%8A%A8%E6%80%81%E5%8A%9F%E8%83%BD)
