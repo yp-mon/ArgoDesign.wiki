@@ -10,7 +10,7 @@ ArgoDesign是一个让工程师从繁琐工作中解脱出来快速、高质量�
 ```
 
 ## 如何使用ArgoDesign
-就像工程师手工写代码时需要分析设计稿、构建Dom结构、调整布局、编写业务逻辑一样，ArgoDesign开发界面也是这几个步骤。
+就像工程师手工写代码时需要分析设计稿、构建Dom结构、调整布局、编写业务逻辑一样，用ArgoDesign开发也是这几个步骤。
 
 [第一步，分析设计稿和创建DOM](https://github.com/yp-mon/ArgoDesign/wiki/%E5%88%86%E6%9E%90%E8%AE%BE%E8%AE%A1%E7%A8%BF%E5%92%8C%E5%88%9B%E5%BB%BADOM)
 
