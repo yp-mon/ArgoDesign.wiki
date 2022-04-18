@@ -3,3 +3,7 @@
 * [ArgoDesign是什么](https://github.com/yp-mon/ArgoDesign/wiki/ArgoDesign#argodesign%E6%98%AF%E4%BB%80%E4%B9%88)
 
 * [第一步，分析设计稿和创建DOM](https://github.com/yp-mon/ArgoDesign/wiki/%E5%88%86%E6%9E%90%E8%AE%BE%E8%AE%A1%E7%A8%BF%E5%92%8C%E5%88%9B%E5%BB%BADOM)
+
+* [第二步，调整布局](https://github.com/yp-mon/ArgoDesign/wiki/%E8%B0%83%E6%95%B4%E5%B8%83%E5%B1%80)
+
+* [第三步，增加动态功能](https://github.com/yp-mon/ArgoDesign/wiki/%E5%8A%A8%E6%80%81%E5%8F%98%E5%8C%96)
