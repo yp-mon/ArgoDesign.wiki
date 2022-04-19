@@ -18,5 +18,5 @@
 
 * [第三步，增加动态功能](https://github.com/yp-mon/ArgoDesign/wiki/%E5%A2%9E%E5%8A%A0%E5%8A%A8%E6%80%81%E5%8A%9F%E8%83%BD)
 
-* [第四步，复制代码](https://github.com/yp-mon/ArgoDesign/wiki#%E7%AC%AC%E5%9B%9B%E6%AD%A5%E5%A4%8D%E5%88%B6%E4%BB%A3%E7%A0%81)
+* [第四步，复制代码](https://github.com/yp-mon/ArgoDesign/wiki/ArgoDesign#%E7%AC%AC%E5%9B%9B%E6%AD%A5%E5%A4%8D%E5%88%B6%E4%BB%A3%E7%A0%81)
 </details>
