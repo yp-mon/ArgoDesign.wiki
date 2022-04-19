@@ -30,8 +30,7 @@ component是构建页面的基本单位，创建dom前需要先生成一个compo
 
 ##### 框选一组图层建成列（AD自动判断图层的嵌套关系）
 
-![cols](https://user-images.githubusercontent.com/40198159/163928075-d2afb15c-55f6-4acc-8dd7-2b9ba2d6c4a6.gif)
-
+![cols](https://user-images.githubusercontent.com/40198159/163928620-37990c84-2efc-4115-8ae0-a3a236a0df38.gif)
 
 注意1：AD可以创建出正确嵌套的行或列，但这组选中的图层不能同时包含行和列，否则会创建错误的DOM结构。工程师要确保一组选中的图层要么是列要么是行，不能同时包含
 
