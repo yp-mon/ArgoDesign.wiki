@@ -4,7 +4,7 @@
 
   <summary>ArgoDesign基本介绍</summary>
 
-* [ArgoDesign是什么](https://github.com/yp-mon/ArgoDesign/wiki/ArgoDesign#argodesign%E6%98%AF%E4%BB%80%E4%B9%88)
+* [ArgoDesign是什么](https://github.com/yp-mon/ArgoDesign/wiki#argodesign%E6%98%AF%E4%BB%80%E4%B9%88)
 
 </details>
 
