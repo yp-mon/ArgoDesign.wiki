@@ -19,16 +19,16 @@ component是构建页面的基本单位，创建dom前需要先生成一个compo
 
 #### 2)创建列
 
-##### * 创建一个空列，并向其中添加元素
+##### 1. 创建一个空列，并向其中添加元素
 ![empty](https://user-images.githubusercontent.com/40198159/163710317-28487a2a-3ab6-42dc-a195-8453d0990b3b.gif)
 
 (不选择任何图层时点击 C button会创建一个空的div col)
 
-##### * 选定图层创建成列，并向其中添加元素
+##### 2. 选定图层创建成列，并向其中添加元素
 ![colv](https://user-images.githubusercontent.com/40198159/163710736-0a47b96f-05ec-4820-8d8b-3435ce287de9.gif)
 
 
-##### * 框选一组图层建成列（AD自动判断图层的嵌套关系）
+##### 3. 框选一组图层建成列（AD自动判断图层的嵌套关系）
 
 ![cols](https://user-images.githubusercontent.com/40198159/163928620-37990c84-2efc-4115-8ae0-a3a236a0df38.gif)
 
