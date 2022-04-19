@@ -7,3 +7,5 @@
 * [第二步，调整布局](https://github.com/yp-mon/ArgoDesign/wiki/%E8%B0%83%E6%95%B4%E5%B8%83%E5%B1%80)
 
 * [第三步，增加动态功能](https://github.com/yp-mon/ArgoDesign/wiki/%E5%A2%9E%E5%8A%A0%E5%8A%A8%E6%80%81%E5%8A%9F%E8%83%BD)
+
+* [第四步，复制代码](https://github.com/yp-mon/ArgoDesign/wiki/%E5%A4%8D%E5%88%B6%E4%BB%A3%E7%A0%81)
