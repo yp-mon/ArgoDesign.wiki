@@ -8,7 +8,7 @@
 ![res](https://user-images.githubusercontent.com/40198159/163715100-e3b43b9d-5a14-4300-ae09-40d7efc82518.gif)
 
 #### 2)清理设计稿
-设计稿加载后，AD会缓存相关资源。点击 文件->open recent-> clear menu 可以清理缓存
+设计稿加载后，AD会缓存相关资源。点击 `文件->open recent-> clear menu ` 可以清理缓存
 
 ### 二、构建Dom
 
